@@ -1,0 +1,60 @@
+.sectionOne{
+    color: red;
+    background-color: blue;
+    width: 100vw;
+    text-decoration: underline;
+    font-size: 20px;
+    font-weight: 800;
+
+}
+.sectionTwo{
+    color: blue;
+    background-color: red;
+    width: 100vw;
+    text-decoration: overline;
+    font-size: 40px;
+    font-weight: lighter;
+
+}
+
+@media screen and(max-width: 480px) {
+    .sectionOne{
+        color: blue;
+    background-color: red;
+    width: 100vw;
+    text-decoration: overline;
+    font-size: 40px;
+    font-weight: lighter;
+       
+ }
+ .sectionTwo{
+     color: red;
+    background-color: blue;
+    width: 100vw;
+    text-decoration: underline;
+    font-size: 20px;
+    font-weight: 800;
+
+ }
+    
+}
+@media screen and (min-width: 1000px) {
+    .sectionOne{
+        color: gray;
+        background: white;
+        text-decoration: none;
+ }
+    a{
+        text-decoration: none;
+        color: linear-gradien(to top, red , blue);
+}
+.sectionTwo{
+    color: purple;
+    background-color: pink;
+    text-decoration: line-through;
+    font-size: 12px;
+}
+    
+}
+    
+}
